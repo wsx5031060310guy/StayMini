@@ -3,7 +3,10 @@ import { listRooms, getRoomBySlug } from "@/lib/rooms-store";
 import { siteConfig } from "@/lib/site-config";
 import { InquiryForm } from "./InquiryForm";
 
-export const metadata = { title: "訂房請求 · 山海間民宿" };
+export const metadata = {
+  title: "訂房請求 · 山海間民宿",
+  description: "向山海間民宿送出訂房請求，選擇房型、入住日期與人數，留下聯絡方式，屋主將以 LINE 或 Email 回覆房況。",
+};
 
 export default async function InquiryPage({
   searchParams,
