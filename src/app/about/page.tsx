@@ -2,7 +2,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { siteConfig } from "@/lib/site-config";
 import { COMPANY } from "@/lib/company";
 
-export const metadata = { title: "關於我們 · 山海間民宿" };
+export const metadata = {
+  title: "關於我們 · 山海間民宿",
+  description: "認識花蓮東海岸的山海間民宿：屋主親自接待，分享民宿故事、在地生活與交通位置，歡迎旅人直接聯繫。",
+};
 
 export default function AboutPage() {
   return (

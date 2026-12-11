@@ -16,7 +16,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
   const { slug } = await params;
   const room = getRoomBySlug(slug);
   if (!room) return { title: "房型不存在" };
-  return { title: `${room.name} · 山海間民宿` };
+  return {
+    title: `${room.name} · 山海間民宿`,
+    description: `${room.name}：${room.description}${room.capacity} 人入住，每晚 ${formatTwd(room.pricePerNight)} 起。`,
+  };
 }
 
 export default async function RoomDetailPage({ params }: { params: Promise<Params> }) {

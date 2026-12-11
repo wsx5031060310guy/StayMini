@@ -5,7 +5,10 @@ import { Button } from "@/components/ui/button";
 import { listRooms } from "@/lib/rooms-store";
 import { formatTwd } from "@/lib/utils";
 
-export const metadata = { title: "房型介紹 · 山海間民宿" };
+export const metadata = {
+  title: "房型介紹 · 山海間民宿",
+  description: "瀏覽山海間民宿各房型的景觀、設備、入住人數與每晚價格，比較後選擇適合的住宿，直接向屋主詢問房況。",
+};
 
 export default function RoomsIndexPage() {
   const rooms = listRooms();
