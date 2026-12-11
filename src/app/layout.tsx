@@ -7,6 +7,8 @@ import { COMPANY } from "@/lib/company";
 export const metadata: Metadata = {
   title: `${siteConfig.name} · 直接訂房，零 OTA 抽成`,
   description: siteConfig.heroSubtitle,
+  // 示範民宿：店名、電話、地址皆虛構，不讓搜尋引擎收錄
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
